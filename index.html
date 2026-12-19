@@ -487,6 +487,11 @@ a.desk:hover{border-bottom-color:currentColor}
 .contact a{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--rule-2);
   font-weight:500;word-break:break-word}
 .contact a:hover{color:var(--accent);border-bottom-color:var(--accent)}
+.wrote{list-style:none;margin:.7rem 0 0;padding:0;display:grid;gap:.3rem;max-width:62ch}
+.wrote li{font-size:.92rem;line-height:1.4;padding-left:.9rem;position:relative}
+.wrote li::before{content:"";position:absolute;left:0;top:.62em;width:5px;height:1px;background:var(--accent)}
+.wrote a{color:var(--ink-2);text-decoration:none}
+.wrote a:hover{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
 .about h3{font-family:var(--serif);font-weight:500;font-size:1.35rem;letter-spacing:-.02em;
   margin:2.8rem 0 .7rem}
 .about .body{max-width:66ch}
@@ -1134,6 +1139,7 @@ function linkedinLabel(url){
 }
 function founderCard(a, eager){
   const contact = [];
+  const mine = posts.filter(p => writesFor(p, a.key));   /* this person's notes, newest first */
   if(a.email) contact.push('<li>Email <a href="mailto:'+esc(a.email)+'">'+esc(a.email)+'</a></li>');
   if(a.linkedin) contact.push('<li>LinkedIn <a href="'+esc(a.linkedin)+'" target="_blank" '
     + 'rel="noopener noreferrer">'+esc(linkedinLabel(a.linkedin))+'</a></li>');
@@ -1159,6 +1165,9 @@ function founderCard(a, eager){
     + (a.course ? '<p class="course">'+esc(a.course)+'</p>' : '')
     + (a.bio ? '<p class="bio">'+esc(a.bio)+'</p>' : '')
     + (contact.length ? '<ul class="contact">'+contact.join('')+'</ul>' : '')
+    + (mine.length ? '<ul class="wrote">' + mine.map(p =>
+        '<li><a href="#/post/'+encodeURIComponent(p.slug)+'">'+esc(p.title)+'</a></li>').join('')
+        + '</ul>' : '')
     + '</div></div>';
 }
 function renderAbout(){
