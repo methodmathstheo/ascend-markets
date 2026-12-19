@@ -42,6 +42,89 @@ Who is affected, and what the move says about the wider market.
    --------------------------------------------------------------- */
 
 const POSTS = [
+  {
+    slug: "bitcoin-crash-insurance-overpriced",
+    title: "Bitcoin's crash insurance is priced for a fall that has already happened",
+    date: "2026-12-19",
+    section: "derivatives",
+    author: "theo",
+    tags: ["Bitcoin", "Options", "Futures"],
+    dataAsOf: "19 December 2026",
+    summary: "With Bitcoin 62% below its record and fear near its floor, put options carry a heavy premium while futures carry almost none, so I would hold exposure through futures and hedge with put spreads, not outright puts.",
+    body: `
+**In one sentence:** with Bitcoin 62% below its record and fear near its floor, put options carry a heavy premium while futures carry almost none, so I would hold exposure through futures and hedge with put spreads, not outright puts.
+
+## 1. The story
+
+Bitcoin traded at about $47,255 on Saturday 19 December, 62.5% below its record of $126,080 set on 6 October 2025 [[1]](https://financefeeds.com/bitcoin-price-47255-saturday-7-percent-jump-in-extreme-fear-bull-51000-bear-43600/). It was down 49.2% for 2026 at the 17 December close and touched a low of about $40,800 on 5 December [[2]](https://admiralmarkets.com/analytics/traders-blog/bitcoin-price-today-18-december-2026).
+
+Three forces drove the fall. The Fed raised rates by a quarter point to 4.00% to 4.25% on 9 December and projected two more rises in 2027 [[3]](https://stockanalysis.com/news/fed-raises-rates-december-2026/). US spot Bitcoin ETFs lost about $7.78bn over six straight weeks, took in $571m in the week to 11 December [[4]](https://news.bitcoin.com/bitcoin-etf/571-million-flows-bitcoin-etfs-after-7-8-billion-exodus/), then lost $902.4m in the week to 18 December [[5]](https://crypto.news/crypto-etf-outflows-bitcoin-ethereum-december-18-2026). Leveraged buyers were forced out along the way: about $719m of positions were liquidated in 24 hours on 15 December, more than $647m of them longs [[2]](https://admiralmarkets.com/analytics/traders-blog/bitcoin-price-today-18-december-2026).
+
+The Crypto Fear and Greed Index reads 12 out of 100 [[1]](https://financefeeds.com/bitcoin-price-47255-saturday-7-percent-jump-in-extreme-fear-bull-51000-bear-43600/). About 210,000 BTC of options, worth roughly $9.9bn at today's price, expire on Deribit on Christmas Day [[6]](https://castlelabs.io/research/topics/predictions).
+
+<figure class="chart"><img src="assets/data/blog-8/c01-etf-daily-flows.png" alt="Bar chart of daily net flows into US spot Bitcoin ETFs from 7 to 18 December 2026. Three days of inflows totalling about $809m were followed by six straight days of outflows, leaving the week to 11 December at plus $571m and the week to 18 December at minus $902m. Source: Farside data via Admiral Markets and crypto.news." width="760" height="428" loading="lazy" style="width:100%;height:auto"></figure>
+
+## 2. The numbers
+
+Options and futures are sending opposite signals: protection against a further fall is expensive, while leverage on the way up is close to free.
+
+| Measure | Latest | Context |
+| --- | --- | --- |
+| Bitcoin price | $47,255 (19 Dec) | 62.5% below the record; 2026 low about $40,800 [[1]](https://financefeeds.com/bitcoin-price-47255-saturday-7-percent-jump-in-extreme-fear-bull-51000-bear-43600/) [[2]](https://admiralmarkets.com/analytics/traders-blog/bitcoin-price-today-18-december-2026) |
+| US spot ETF flows | -$902.4m (week to 18 Dec) | $1.71bn out so far in December, after about $6.2bn in November [[5]](https://crypto.news/crypto-etf-outflows-bitcoin-ethereum-december-18-2026) |
+| 30-day implied volatility (DVOL) | 66.1 (18 Dec) | About 3.5% a day; down from a peak near 139 in early December [[6]](https://castlelabs.io/research/topics/predictions) [[7]](https://primexbt.com/news/bitcoin-options-traders-keep-paying-for-put-protection-ahead-of-9-8b-christmas-e/) |
+| Put premium, Christmas expiry | -20.1 points (reported 14 Dec) | The 25-delta risk reversal: puts cost about 20 volatility points more than matching calls [[7]](https://primexbt.com/news/bitcoin-options-traders-keep-paying-for-put-protection-ahead-of-9-8b-christmas-e/) |
+| Futures basis, December contract | 1.4% to 4.5% a year across exchanges (4 Dec) | 2026 median 3.8%, against 10.4% in 2024; Fed funds at 4.00% to 4.25% [[8]](https://algosys.ai/academy/trading/bitcoin-futures-basis) |
+
+Three details sharpen the picture.
+
+- **The crash premium is higher than in past crises.** A BitGo report on 18 December found the 90-day put skew, adjusted for volatility, above its peaks in five earlier stress events, including the FTX collapse in 2022 [[9]](https://crypto.news/bitcoin-options-put-skew-quantum-risk-bitgo/). On 6 December, puts 20% below the market traded at 118% implied volatility against 86% for calls 20% above it [[10]](https://cryptoslate.com/bitcoins-8-6-billion-christmas-options-expiry-carries-a-downside-premium/).
+- **The $45,000 strike is the crowded one.** On 12 December the Christmas expiry held 7,373 BTC of puts there against 385 BTC of calls, a ratio of 19 to 1 [[11]](https://finance.biggo.com/news/1fd32649-6a79-4852-b2d3-57ef3819d4ef).
+- **Futures pay almost no premium for leverage.** On most exchanges the basis sits at or below the Fed funds rate, so a futures long costs about the same to carry as holding dollars. The median on Binance's quarterly contract was 10.4% in 2024 and is 3.8% this year [[8]](https://algosys.ai/academy/trading/bitcoin-futures-basis).
+
+<figure class="chart"><img src="assets/data/blog-8/c02-futures-basis-by-year.png" alt="Bar chart of the median annualised basis of Binance's front quarterly Bitcoin future by year: 10.8% in 2020, 12.9% in 2021, 1.7% in 2022, 5.3% in 2023, 10.4% in 2024, 6.2% in 2025 and 3.8% in 2026, the lowest since 2022. Source: Algosys." width="760" height="428" loading="lazy" style="width:100%;height:auto"></figure>
+
+## 3. Why it matters
+
+My rule from Blog #3 still holds: buy options where insurance is cheap, and use futures where it is dear. In October, equity puts were cheap. In Bitcoin today the reverse is true: investors are paying a bigger premium for puts over calls than they did during FTX, after a 62% fall.
+
+- **Holders: hedge with a put spread, not a put.** Buying a put near $45,000 and selling one near $40,000 turns the skew to your advantage. The put you sell is priced at a higher implied volatility than the one you buy, which cuts the cost of the hedge. The strikes are illustrative.
+- **New buyers: futures carry no premium.** With the basis near the cash rate, a futures long has no leverage premium to pay. The cost is margin: losses are settled daily.
+- **Volatility sellers are paid to wait.** Anyone selling puts at these prices earns a large premium if Bitcoin simply holds its range, and carries the loss if it does not.
+- **ETF investors are exposed on the day.** US markets are shut on 25 December, so spot ETFs cannot trade while the options settle [[12]](https://www.dipprofit.com/bitcoin-options-expiry-december-2026/).
+
+The second-order effect is the futures curve itself. A basis below 4% says the leveraged buyers who paid 10% a year in 2024 have gone. Until it rises, I read rallies as short covering, not new money. Saturday's 7% bounce was put down to short liquidations [[1]](https://financefeeds.com/bitcoin-price-47255-saturday-7-percent-jump-in-extreme-fear-bull-51000-bear-43600/).
+
+## 4. The other side
+
+The best case against me is that expensive insurance is sometimes expensive for a reason. The Fed is still hiking [[3]](https://stockanalysis.com/news/fed-raises-rates-december-2026/), and spot ETFs still hold roughly $49bn of net inflows that can leave [[4]](https://news.bitcoin.com/bitcoin-etf/571-million-flows-bitcoin-etfs-after-7-8-billion-exodus/). If outflows return to November's pace, about $5.24bn between 17 November and 4 December [[2]](https://admiralmarkets.com/analytics/traders-blog/bitcoin-price-today-18-december-2026), a put spread stops paying at its lower strike while an outright put keeps going. BitGo also points to a risk no trading range can capture: advances in quantum computing that could threaten Bitcoin's cryptography [[9]](https://crypto.news/bitcoin-options-put-skew-quantum-risk-bitgo/).
+
+Futures have their own risk. Implied volatility prices moves of about 3.5% a day [[6]](https://castlelabs.io/research/topics/predictions), so a leveraged long can be margin-called before any recovery arrives. And a low basis is not a buy signal: its median was 1.7% across 2022 [[8]](https://algosys.ai/academy/trading/bitcoin-futures-basis), a year in which Bitcoin kept falling.
+
+## 5. What I'm watching
+
+- **23 December, US PCE inflation.** October core PCE was 3.3% [[2]](https://admiralmarkets.com/analytics/traders-blog/bitcoin-price-today-18-december-2026). A hotter November print makes the two projected 2027 rises look too few and weakens the case for adding exposure.
+- **25 December, 08:00 UTC, the Christmas options expiry.** Settlement uses a 30-minute average of the index [[11]](https://finance.biggo.com/news/1fd32649-6a79-4852-b2d3-57ef3819d4ef). Above $45,000, most of the crowded puts expire worthless and I would expect implied volatility to fall. A daily close below it opens the way back to the 2026 low near $40,800.
+- **26 to 27 January 2027, the Fed meets** [[2]](https://admiralmarkets.com/analytics/traders-blog/bitcoin-price-today-18-december-2026). If the futures basis is back above 6% before then, leveraged buyers have returned and I would stop treating rallies as short covering.
+
+## References
+
+1. FinanceFeeds (19 Dec 2026). *Bitcoin Price $47,255: 7% Saturday Jump in Extreme Fear*. [financefeeds.com](https://financefeeds.com/bitcoin-price-47255-saturday-7-percent-jump-in-extreme-fear-bull-51000-bear-43600/)
+2. Admiral Markets (18 Dec 2026). *Bitcoin Price 18 December 2026: Why BTC Is Stuck at $44,700 in Extreme Fear*. [admiralmarkets.com](https://admiralmarkets.com/analytics/traders-blog/bitcoin-price-today-18-december-2026)
+3. Stock Analysis (9 Dec 2026). *Fed raises rates by 0.25% to 4 to 4.25%, projects two more hikes in 2027*. [stockanalysis.com](https://stockanalysis.com/news/fed-raises-rates-december-2026/)
+4. Bitcoin.com News (14 Dec 2026). *$571 Million Flows Into Bitcoin ETFs After $7.8 Billion Exodus*. [news.bitcoin.com](https://news.bitcoin.com/bitcoin-etf/571-million-flows-bitcoin-etfs-after-7-8-billion-exodus/)
+5. crypto.news (19 Dec 2026). *Crypto ETFs shed $842.6M as Bitcoin fund outflows wipe out weekly gains*. [crypto.news](https://crypto.news/crypto-etf-outflows-bitcoin-ethereum-december-18-2026)
+6. Castle Labs (18 Dec 2026). *Prediction Markets, Options and Volatility*. [castlelabs.io](https://castlelabs.io/research/topics/predictions)
+7. PrimeXBT, citing Bitget Wallet research (14 Dec 2026). *Bitcoin Options Traders Keep Paying for Put Protection Ahead of $9.8B Christmas Expiry*. [primexbt.com](https://primexbt.com/news/bitcoin-options-traders-keep-paying-for-put-protection-ahead-of-9-8b-christmas-e/)
+8. Algosys (4 Dec 2026). *Bitcoin Futures Basis: Annualized Basis on 4 Exchanges and a History Check Since 2020*. [algosys.ai](https://algosys.ai/academy/trading/bitcoin-futures-basis)
+9. crypto.news, citing BitGo research (18 Dec 2026). *Bitcoin crash protection premium surpasses FTX levels as quantum fears grow*. [crypto.news](https://crypto.news/bitcoin-options-put-skew-quantum-risk-bitgo/)
+10. CryptoSlate (6 Dec 2026). *Bitcoin's $8.6 billion Christmas options expiry carries a downside premium*. [cryptoslate.com](https://cryptoslate.com/bitcoins-8-6-billion-christmas-options-expiry-carries-a-downside-premium/)
+11. BigGo Finance (12 Dec 2026). *Bitcoin's $9.9 Billion Christmas Options Expiry Puts the Focus on $45,000, Not the $64,000 'Max Pain'*. [finance.biggo.com](https://finance.biggo.com/news/1fd32649-6a79-4852-b2d3-57ef3819d4ef)
+12. Dipprofit (13 Dec 2026). *Bitcoin options expiry December 2026: what to watch*. [dipprofit.com](https://www.dipprofit.com/bitcoin-options-expiry-december-2026/)
+
+*For education only, not investment advice.*
+`
+  },
      {
     slug: "apollo-ai-lending-risk-underpriced",
     title: "Lenders are charging almost nothing for extra AI risk, just as rates start to bite",
