@@ -636,10 +636,9 @@ const AUTHORS = {
   christian: {
     key:'christian', name:'Christian Walton', first:'Christian', initials:'CW',
     founder:true,
-    course:'BSc Mathematics with Data Science Undergrad @ LSE',
+    course:'BSc Mathematics with Data Science Undergraduate @ LSE',
     bio:'',
     email:'c.walton2@lse.ac.uk',
-    phone:'+44 7843 160935', tel:'+447843160935',
     linkedin:'',
     photo:'assets/founders/christian.jpg',
     alt:'Portrait of Christian Walton, co-founder of Ascend Markets'
@@ -647,55 +646,49 @@ const AUTHORS = {
   theo: {
     key:'theo', name:'Theo Elwell', first:'Theo', initials:'TE',
     founder:true,
-    course:'BSc Economics Undergrad @ Loughborough University',
+    course:'BSc Economics Undergraduate @ Loughborough University',
     bio:'',
     email:'T.Elwell1-24@student.lboro.ac.uk',
-    phone:'+44 7471 901337', tel:'+447471901337',
     linkedin:'',
     photo:'assets/founders/theo.jpg',
     alt:'Portrait of Theo Elwell, co-founder of Ascend Markets'
   },
       jimmy: {
     key:'jimmy', name:'Jimmy Carlton', first:'Jimmy', initials:'JC',
-    course:'BSc Economics, Accounting and Finance Undergrad @ University of Kent',
+    course:'BSc Economics, Accounting and Finance Undergraduate @ University of Kent',
     email:'Jc2315@kent.ac.uk',
-    phone:'+44 7834 720207', tel:'+447834720207',
     linkedin:'',
     photo:'assets/founders/jimmy.jpg',
     alt:'Portrait of Jimmy Carlton of Ascend Markets'
   },
   zac: {
     key:'zac', name:'Zac Kemp', first:'Zac', initials:'ZK',
-    course:'BSc Mathematics Undergrad @ University of Nottingham',
+    course:'BSc Mathematics Undergraduate @ University of Nottingham',
     email:'pmyzk2@nottingham.ac.uk',
-    phone:'+44 7493 214246', tel:'+447493214246',
     linkedin:'',
     photo:'assets/founders/zac.jpg',
     alt:'Portrait of Zac Kemp of Ascend Markets'
   },
   billy: {
     key:'billy', name:'Billy Hyams', first:'Billy', initials:'BH',
-    course:'BSc Economics Undergrad @ University of Nottingham',
+    course:'BSc Economics Undergraduate @ University of Nottingham',
     email:'leybh12@nottingham.ac.uk',
-    phone:'+44 7852 151955', tel:'+447852151955',
     linkedin:'',
     photo:'assets/founders/billy.jpg',
     alt:'Portrait of Billy Hyams of Ascend Markets'
   },
   ben: {
     key:'ben', name:'Ben Patrick', first:'Ben', initials:'BP',
-    course:'BSc Economics and Politics Undergrad @ LSE',
+    course:'BSc Economics and Politics Undergraduate @ LSE',
     email:'',
-    phone:'', tel:'',
     linkedin:'',
     photo:'assets/founders/ben.jpg',
     alt:'Portrait of Ben Patrick of Ascend Markets'
   },
   george: {
     key:'george', name:'George Bennet', first:'George', initials:'GB',
-    course:'BSc Economics Undergrad @ University of Nottingham',
+    course:'BSc Economics Undergraduate @ University of Nottingham',
     email:'Leygb11@nottingham.ac.uk',
-    phone:'+44 7720 229597', tel:'+447720229597',
     linkedin:'',
     photo:'assets/founders/george.jpg',
     alt:'Portrait of George Bennet of Ascend Markets'
@@ -1142,8 +1135,6 @@ function linkedinLabel(url){
 function founderCard(a, eager){
   const contact = [];
   if(a.email) contact.push('<li>Email <a href="mailto:'+esc(a.email)+'">'+esc(a.email)+'</a></li>');
-  if(a.phone) contact.push('<li>Phone <a href="tel:'+esc(a.tel || a.phone.replace(/\s+/g,''))+'">'
-    + esc(a.phone)+'</a></li>');
   if(a.linkedin) contact.push('<li>LinkedIn <a href="'+esc(a.linkedin)+'" target="_blank" '
     + 'rel="noopener noreferrer">'+esc(linkedinLabel(a.linkedin))+'</a></li>');
   const sec = resolveSec(a.section);
